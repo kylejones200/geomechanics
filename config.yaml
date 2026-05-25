@@ -1,0 +1,11 @@
+course: EESC 6820 Geomechanics
+run:
+  log_level: INFO
+  title: Geomechanics
+paths:
+  data_dir: data
+input_files:
+  stress: stress_states.csv
+  rock: rock_properties.csv
+npwgd:
+  query: SHALE_TDS_STATS
